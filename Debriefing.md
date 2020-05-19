@@ -5,17 +5,12 @@ Astma behandelen
 Foxfit werkt samen met een beweegmonitor en helpt kinderen met astma om hun beweegactiviteiten te plannen en daadwerkelijk uit te voeren. Ontwikkeld door GainPlay Studio in nauwe samenwerking met de Hogeschool van Amsterdam.
 
 ## Wat wil de opdrachtgever:
-Annette Brons wil de huidige datavisualisaties van de data duidelijker en uitgebreider beschikbaar hebben. Voor het kind moeten de datavisualisaties duidelijker worden, voor de zorgbegeleiders moeten de visualisaties meer gedetailleerd worden om zo de data beter te kunnen gebruiken.
+Onze opdrachtgever Annette Brons wil de huidige datavisualisaties van de data duidelijker en uitgebreider beschikbaar hebben. Voor het kind moeten de datavisualisaties duidelijker worden, voor de zorgbegeleiders moeten de visualisaties meer gedetailleerd worden om zo de data beter te kunnen gebruiken.
  
-### Gegevens contactpersoon
-- Annette Brons
-- 0621156976
-- a.e.brons@hva.nl
-
 ## Opdracht:
-Op dit moment kunnen de zorgverleners die kinderen met astma begeleiden in enkele simpele grafieken per week zien wat de voortgang is. Deze geven te weinig informatie en maken het voor de gebruikers lastig om per week de voortgang te vergelijken. 
+De opdracht is tweeledig. Enerzijds moeten de huidige datavisualisaties verbeterd worden. Op dit moment kunnen de zorgverleners die kinderen met astma begeleiden in enkele simpele grafieken per week zien wat de voortgang is. Deze geven te weinig informatie en maken het voor de gebruikers lastig om per week de voortgang te vergelijken. 
  
-Daarnaast blijken zorgverleners de grafieken die eigenlijk puur voor hen bedoeld waren ook te gebruiken om de kinderen hun voortgang uit te leggen. Zodoende zou het een fijne toevoeging zijn om de grafieken ook weer te geven op een manier dat het voor de kinderen makkelijk te interpreteren is.
+Daarnaast blijken zorgverleners de grafieken die eigenlijk puur voor hen bedoeld waren ook te gebruiken om de kinderen hun voortgang uit te leggen. Zodoende zou het een fijne toevoeging zijn om de grafieken in twee vormen weer te kunnen geven, waarbij de tweede vorm voor de kinderen makkelijk te interpreteren is.
  
 Bij deze datavisualisaties maken wij gebruik van data die verzameld wordt door de beweegmeter die deze kinderen gedurende een periode van zes weken dragen. De data van de eerste week dient als nulmeting. 
 
