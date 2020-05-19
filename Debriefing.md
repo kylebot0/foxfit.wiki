@@ -22,6 +22,7 @@ Bij deze datavisualisaties maken wij gebruik van data die verzameld wordt door d
 ## Welke middelen hebben wij nodig:
 - Database met de beschikbare data
 - Testdata in een JSON / excel / csv bestand, voor 6 weken. Het liefst alle beschikbare data van het kind.
+- toegang tot de applicatie voor kinderen
 
 ## Requirements:
 ### Voor kinderen:
