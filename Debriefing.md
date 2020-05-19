@@ -8,9 +8,9 @@ Foxfit werkt samen met een beweegmonitor en helpt kinderen met astma om hun bewe
 Annette Brons wil de huidige datavisualisaties van de data duidelijker en uitgebreider beschikbaar hebben. Voor het kind moeten de datavisualisaties duidelijker worden, voor de zorgbegeleiders moeten de visualisaties meer gedetailleerd worden om zo de data beter te kunnen gebruiken.
  
 ### Gegevens contactpersoon
-Annette Brons
-0621156976
-a.e.brons@hva.nl
+- Annette Brons
+- 0621156976
+- a.e.brons@hva.nl
 
 ## Opdracht:
 Op dit moment kunnen de zorgverleners die kinderen met astma begeleiden in enkele simpele grafieken per week zien wat de voortgang is. Deze geven te weinig informatie en maken het voor de gebruikers lastig om per week de voortgang te vergelijken. 
@@ -19,10 +19,13 @@ Daarnaast blijken zorgverleners de grafieken die eigenlijk puur voor hen bedoeld
  
 Bij deze datavisualisaties maken wij gebruik van data die verzameld wordt door de beweegmeter die deze kinderen gedurende een periode van zes weken dragen. De data van de eerste week dient als nulmeting. 
 
-## Welke middelen hebben wij nodig:
-- Database met de beschikbare data
-- Testdata in een JSON / excel / csv bestand, voor 6 weken. Het liefst alle beschikbare data van het kind.
+## Beschikbare middelen:
+- achtergrondinformatie
+- Testdata in een JSON bestand, voor 6 weken.
+- Voorbeeld-queries
+- Toegang tot de database met de beschikbare data
 - toegang tot de applicatie voor kinderen
+- Toegang tot het dashboard voor zorgverleners
 
 ## Requirements:
 ### Voor kinderen:
@@ -41,16 +44,20 @@ Bij deze datavisualisaties maken wij gebruik van data die verzameld wordt door d
 Op elke vrijdag aan het eind van elke week, zullen wij om 16.00 uur onze voortgang bespreken met de opdrachtgever. Op elke maandag zullen wij met onze Coach Laurens de progressie van het project bespreken.
 ### Voorlopige planning:
 **Week 1:**
-- Data ophalen, connectie database samen met het definiëren van de queries.
+- Data ophalen:
+  - connectie maken met de database
+  - queries definiëren
+- Beschikbare data onderzoeken
+- Schetsen van visualisatiemogelijkheden
 
 **Week 2:**
-- Eerst versie van de visualisaties
+- Eerste versie van de visualisaties
 
 **Week 3:**
 - Visualisaties interactief maken
 
 **Week 4:**
-- Feedback toepassen van de visualisaties
+- Feedback toepassen op de visualisaties
 - Dashboard maken wat past bij de visualisaties
 
 **Week 5:**
