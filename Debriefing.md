@@ -1,10 +1,10 @@
 # Debriefing FoxFit
-## Inleiding:
+## Context
 Het Foxfit platform is een mobiele applicatie voor kinderen en een website voor behandelaren met als doel kinderen met astma behandelen door ze te motiveren en ondersteunen om meer te bewegen. Foxfit is onderdeel van de SIMBA studie en is op dit moment bezig met een pilot.
 Astma behandelen
 Foxfit werkt samen met een beweegmonitor en helpt kinderen met astma om hun beweegactiviteiten te plannen en daadwerkelijk uit te voeren. Ontwikkeld door GainPlay Studio in nauwe samenwerking met de Hogeschool van Amsterdam.
 
-## Wat wil de opdrachtgever:
+## De wens van de opdrachtgever
 Onze opdrachtgever Annette Brons wil de huidige datavisualisaties van de data duidelijker en uitgebreider beschikbaar hebben. Voor het kind moeten de datavisualisaties duidelijker worden, voor de zorgbegeleiders moeten de visualisaties meer gedetailleerd worden om zo de data beter te kunnen gebruiken.
  
 ## Opdracht:
@@ -22,7 +22,7 @@ Bij deze datavisualisaties maken wij gebruik van data die verzameld wordt door d
 - toegang tot de applicatie voor kinderen
 - Toegang tot het dashboard voor zorgverleners
 
-## Requirements:
+## Vereisten:
 ### Voor kinderen:
 - Simpel en aantrekkelijk voor kinderen van 7 - 12 jaar
 - Score van beweegmeter die zij zelf ook zien in grafiek opnemen
@@ -37,6 +37,7 @@ Bij deze datavisualisaties maken wij gebruik van data die verzameld wordt door d
 
 ## Planning:
 Op elke vrijdag aan het eind van elke week, zullen wij om 16.00 uur onze voortgang bespreken met de opdrachtgever. Op elke maandag zullen wij met onze Coach Laurens de progressie van het project bespreken.
+
 ### Voorlopige planning:
 **Week 1:**
 - Data ophalen:
