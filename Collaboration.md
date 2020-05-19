@@ -27,7 +27,7 @@ When you have solved the issue, you've been working on, you can do a pull reques
 1. Go to the online repository.
 2. Select the branch you've worked on.
 3. Click "create pull request"
-4. Add me: lennartdeknikker to "assignees"
+4. Add the repo owner: kylebot0 to "assignees"
 5. Write down a summary of your changes
 6. Create the pull request
 
