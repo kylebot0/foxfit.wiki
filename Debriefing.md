@@ -2,21 +2,21 @@
 ## Context
 Het Foxfit platform is een mobiele applicatie voor kinderen en een website voor behandelaren met als doel kinderen met astma behandelen door ze te motiveren en ondersteunen om meer te bewegen. Foxfit is onderdeel van de SIMBA studie en is op dit moment bezig met een pilot.
 Astma behandelen
-Foxfit werkt samen met een beweegmonitor en helpt kinderen met astma om hun beweegactiviteiten te plannen en daadwerkelijk uit te voeren. Ontwikkeld door GainPlay Studio in nauwe samenwerking met de Hogeschool van Amsterdam.
+Foxfit werkt samen met een beweegmonitor en helpt kinderen met astma om hun beweegactiviteiten te plannen en daadwerkelijk uit te voeren. Ontwikkeld door de Hogeschool van Amsterdam in samenwerking met GainPlay Studio .
 
 ## De wens van de opdrachtgever
 Onze opdrachtgever Annette Brons wil de huidige datavisualisaties van de data duidelijker en uitgebreider beschikbaar hebben. Voor het kind moeten de datavisualisaties duidelijker worden, voor de zorgbegeleiders moeten de visualisaties meer gedetailleerd worden om zo de data beter te kunnen gebruiken.
  
 ## Opdracht:
-De opdracht is tweeledig. Enerzijds moeten de huidige datavisualisaties verbeterd worden. Op dit moment kunnen de zorgverleners die kinderen met astma begeleiden in enkele simpele grafieken per week zien wat de voortgang is. Deze geven te weinig informatie en maken het voor de gebruikers lastig om per week de voortgang te vergelijken. 
+De opdracht is tweeledig. Enerzijds moeten de huidige datavisualisaties verbeterd worden. Op dit moment kunnen de zorgverleners die kinderen met astma begeleiden in enkele simpele grafieken per week zien wat de voortgang is. Deze geven nog te weinig informatie, laden langzaam en kunnen de data misschien op een mooiere en duidelijkere manier weergeven. 
  
 Daarnaast blijken zorgverleners de grafieken die eigenlijk puur voor hen bedoeld waren ook te gebruiken om de kinderen hun voortgang uit te leggen. Zodoende zou het een fijne toevoeging zijn om de grafieken in twee vormen weer te kunnen geven, waarbij de tweede vorm voor de kinderen makkelijk te interpreteren is.
  
-Bij deze datavisualisaties maken wij gebruik van data die verzameld wordt door de beweegmeter die deze kinderen gedurende een periode van zes weken dragen. De data van de eerste week dient als nulmeting. 
+Bij deze datavisualisaties maken wij gebruik van data die verzameld wordt door de beweegmeter die deze kinderen gedurende een periode van zeven weken dragen. De data van de eerste week dient als nulmeting. Daarnaast ontvangen we data uit de applicatie op de telefoons van de kinderen. Hierin geven zij bijvoorbeeld aan hoe zij zich elke dag voelen. De belangrijkste relatie die voor zorgverleners zichtbaar moet worden, is de relatie tussen ochtend- en avondscores en het beweeggedrag.
 
 ## Beschikbare middelen:
 - achtergrondinformatie
-- Testdata in een JSON bestand, voor 6 weken.
+- Testdata in een JSON bestand, voor 7 weken.
 - Voorbeeld-queries
 - Toegang tot de database met de beschikbare data
 - toegang tot de applicatie voor kinderen
@@ -34,6 +34,7 @@ Bij deze datavisualisaties maken wij gebruik van data die verzameld wordt door d
 - De mogelijkheid om weken met elkaar te kunnen vergelijken
 - Beweeggedrag inzichtelijk maken
 - Relaties kunnen leggen via de beschikbare data
+- Relatie tussen de ochtendscore/avondscore en beweeggedrag kunnen bekijken.
 
 ## Planning:
 Op elke vrijdag aan het eind van elke week, zullen wij om 16.00 uur onze voortgang bespreken met de opdrachtgever. Op elke maandag zullen wij met onze Coach Laurens de progressie van het project bespreken.
