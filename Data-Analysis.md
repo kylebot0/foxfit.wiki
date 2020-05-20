@@ -1,0 +1,2 @@
+Om tot ideeën voor datavisualisaties te komen, leek het ons belangrijk eerst de beschikbare data goed te onderzoeken. Onderstaand diagram toont de gegevens in de tabellen die voor ons relevant zijn en de relaties tussen deze gegevens:
+![data analysis](https://github.com/kylebot0/foxfit/blob/master/wiki-assets/data-analysis.png)
