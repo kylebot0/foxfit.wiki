@@ -1,18 +1,19 @@
 ## Coaching Laurens
 
 Hoe zal het er uit zien met echte data? Komt dit overeen
-Hoe ziet het er uit als iemand niet gesport heeft?
-X as erbij zetten
-Multiple line chart -> licht medium en zwaar
-Makkelijker het verloop zien
-Misschien alle dagen naast elkaar -> dus alle 49 dagen
-Kopje voorwaarden erbij in de debriefing
--> tone of voice etc.
-Verdeel jobstorsies ipv grafieken
-Misschien 1 iemand focussen op een kind en 2 op de zorgverleners
-1 backend opzetten met de api -> 2 frontends, 1 voor zorgverleners, 1 voor de kids
-Eisen opnieuw opstellen misschien met Moscow
-Hoe zou het uitgebreid kunnen worden? (Accounts, sessions etc)
+- Hoe ziet het er uit als iemand niet gesport heeft?
+- X as erbij zetten
+- Multiple line chart -> licht medium en zwaar
+- Makkelijker het verloop zien
+- Misschien alle dagen naast elkaar -> dus alle 49 dagen
+- Kopje voorwaarden erbij in de debriefing
+* tone of voice etc.
+- Verdeel jobstorsies ipv grafieken
+- Misschien 1 iemand focussen op een kind en 2 op de zorgverleners
+- 1 backend opzetten met de api -> 2 frontends, 1 voor zorgverleners, 1 voor de kids
+- Eisen opnieuw opstellen misschien met Moscow
+
+#### Hoe zou het uitgebreid kunnen worden? (Accounts, sessions etc)
 - Privacy (should have)
 - Etc
 
