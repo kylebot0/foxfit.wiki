@@ -21,9 +21,9 @@ simbapam.pam_data
 ```
 {
 date: Date: (YYYY-MM-DDTHH-MM-SS.SSSZ),
-heavy_activity: Numbe:r of minutes of heavy activity,
-light_activity: Number: of minutes of light activity,
-medium_activity: Number: of minutes of medium activity,
+light_activity: Number: of minutes of light activity (max 201 in testdata),
+medium_activity: Number: of minutes of medium activity (max 121 in testdata),
+heavy_activity: Numbe:r of minutes of heavy activity (max 61 in testdata),
 pam_id: Number: Id of the pam tracker,
 scores: Number: used to calculate the totalscore,
 total_score: Number
