@@ -39,12 +39,12 @@ goalweek3: Number: goal of minutes activity,
 goalweek4: Number: goal of minutes activity,
 goalweek5: Number: goal of minutes activity,
 goalweek6: Number: goal of minutes activity,
-trofee1: Number: trophy obtained (1 = bronse, 2 = silver, 3 = gold),
-trofee2: Number: trophy obtained (1 = bronse, 2 = silver, 3 = gold),
-trofee3: Number: trophy obtained (1 = bronse, 2 = silver, 3 = gold),
-trofee4: Number: trophy obtained (1 = bronse, 2 = silver, 3 = gold),
-trofee5: Number: trophy obtained (1 = bronse, 2 = silver, 3 = gold),
-trofee6: Number: trophy obtained (1 = bronse, 2 = silver, 3 = gold)
+trofee1: Number: trophy obtained (1 = bronze, 2 = silver, 3 = gold),
+trofee2: Number: trophy obtained (1 = bronze, 2 = silver, 3 = gold),
+trofee3: Number: trophy obtained (1 = bronze, 2 = silver, 3 = gold),
+trofee4: Number: trophy obtained (1 = bronze, 2 = silver, 3 = gold),
+trofee5: Number: trophy obtained (1 = bronze, 2 = silver, 3 = gold),
+trofee6: Number: trophy obtained (1 = bronze, 2 = silver, 3 = gold)
 username: String "username"
 }
 ```
