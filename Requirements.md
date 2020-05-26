@@ -11,10 +11,10 @@
 - Beweeggedrag inzichtelijk maken
 - Relaties kunnen leggen via de beschikbare data
 - Relatie tussen de ochtend- / avondscore en beweeggedrag kunnen bekijken.
+- Een simpele en aantrekkelijke weergave voor kinderen van 7 - 12 jaar
 
 ## Should have
 - API beveiligen via een wachtwoord of JSON Web Tokens
-- Een simpele en aantrekkelijke weergave voor kinderen van 7 - 12 jaar
 
 ## Could have
 - Data in grafieken onderling gelinkt, zodat als in 1 grafiek parameters worden aangepast, de andere grafieken mee muteren.
