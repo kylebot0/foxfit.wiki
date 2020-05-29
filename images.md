@@ -1,0 +1,8 @@
+![afb 1](https://github.com/kylebot0/foxfit/blob/master/wiki-assets/Datavis2.png)
+![afb 1](https://github.com/kylebot0/foxfit/blob/master/wiki-assets/Line-chart1.png)
+![afb 1](https://github.com/kylebot0/foxfit/blob/master/wiki-assets/Line-chart2.png)
+![afb 1](https://github.com/kylebot0/foxfit/blob/master/wiki-assets/Line-chart3.png)
+![afb 1](https://github.com/kylebot0/foxfit/blob/master/wiki-assets/Line-chart4.png)
+![afb 1](https://github.com/kylebot0/foxfit/blob/master/wiki-assets/gevoel_kind.png)
+![afb 1](https://github.com/kylebot0/foxfit/blob/master/wiki-assets/image.png)
+![afb 1](https://github.com/kylebot0/foxfit/blob/master/wiki-assets/image%20(1).png)
