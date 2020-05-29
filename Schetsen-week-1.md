@@ -1,5 +1,3 @@
-# Schetsen meeting 1
-
 ### Activiteit per intensiteit - horizontaal staafdiagram
 ![afb 1](https://github.com/kylebot0/foxfit/blob/master/wiki-assets/Datavis2.png)
 
