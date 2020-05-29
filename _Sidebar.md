@@ -15,4 +15,6 @@
 ## Sprint
 - [Sprint week 1](https://github.com/kylebot0/foxfit/wiki/Sprint-Week-1)
 
-
+## Schetsen
+- [Schetsen week 1](https://github.com/kylebot0/foxfit/wiki/Schetsen-week-1)
+- [Schetsen week 2](https://github.com/kylebot0/foxfit/wiki/Schetsen-week-2)
