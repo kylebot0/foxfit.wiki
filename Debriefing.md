@@ -36,6 +36,27 @@ Bij deze datavisualisaties maken wij gebruik van data die verzameld wordt door d
 - Relaties kunnen leggen via de beschikbare data
 - Relatie tussen de ochtendscore/avondscore en beweeggedrag kunnen bekijken.
 
+## Requirements:
+### Wat moet er in de applicatie
+- Dashboard waar de relatie tussen beweging en hoe kinderen zich voelen per week duidelijk is.
+- API om data mee op te halen
+- Score van beweegmeter die zij zelf ook zien in grafiek opnemen
+- Duidelijk aangeven in de grafiek of het dagdoel wel of niet behaald is
+- Behaalde trofeeën kunnen terugvinden in de grafieken
+- Gedetailleerdere visualisaties over de data
+- De mogelijkheid om weken met elkaar te kunnen vergelijken
+- Beweeggedrag inzichtelijk maken
+- Relaties kunnen leggen via de beschikbare data
+- Relatie tussen de ochtend- / avondscore en beweeggedrag kunnen bekijken.
+- Een simpele en aantrekkelijke weergave voor kinderen van 7 - 12 jaar
+
+### Wat zouden wij graag willen toevoegen
+- API beveiligen via een wachtwoord of JSON Web Tokens
+
+### Wat zouden wij als extra kunnen maken
+- Data in grafieken onderling gelinkt, zodat als in 1 grafiek parameters worden aangepast, de andere grafieken mee muteren.
+- Het dashboard redesignen
+
 ## Planning:
 Op elke vrijdag aan het eind van elke week, zullen wij om 16.00 uur onze voortgang bespreken met de opdrachtgever. Op elke maandag zullen wij met onze Coach Laurens de progressie van het project bespreken.
 
