@@ -12,9 +12,13 @@
 
 ## Feedback
 - [Feedback week 1](https://github.com/kylebot0/foxfit/wiki/Feedback-Week-1)
+- [Feedback week 2](https://github.com/kylebot0/foxfit/wiki/Feedback-Week-2)
+- [Feedback week 3](https://github.com/kylebot0/foxfit/wiki/Feedback-Week-3)
 
 ## Sprint
 - [Sprint week 1](https://github.com/kylebot0/foxfit/wiki/Sprint-Week-1)
+- [Sprint week 2](https://github.com/kylebot0/foxfit/wiki/Sprint-Week-2)
+- [Sprint week 3](https://github.com/kylebot0/foxfit/wiki/Sprint-Week-3)
 
 ## Schetsen
 - [Schetsen week 1](https://github.com/kylebot0/foxfit/wiki/Schetsen-week-1)
