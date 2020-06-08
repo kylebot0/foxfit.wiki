@@ -12,7 +12,8 @@
 
 ## Feedback
 - [Feedback week 1](https://github.com/kylebot0/foxfit/wiki/Feedback-Week-1)
-- [Feedback week 3](https://github.com/kylebot0/foxfit/wiki/Feedback-Week-3)
+- [Feedback week 2](https://github.com/kylebot0/foxfit/wiki/Feedback-Week-3)
+- [Feedback week 4](https://github.com/kylebot0/foxfit/wiki/Feedback-Week-4)
 
 ## Sprint
 - [Sprint week 1](https://github.com/kylebot0/foxfit/wiki/Sprint-Week-1)
