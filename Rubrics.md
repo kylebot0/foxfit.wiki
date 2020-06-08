@@ -51,3 +51,14 @@ De student kan uitleggen hoe de app dit aanpakt
 - Er is een user scenario geschreven dat aansluit bij de identiteit van de test persoon.
 - De student kan een test opzetten.
 - De student kan testresultaten toepassen om een ontwerp te verbeteren.
+
+## Wat denken wij toe te passen?
+### WAFS
+- De code bevat geen syntaxfouten en is netjes opgemaakt
+- Code is correct gescoped en opgedeeld in modules die overeen komen met het actor diagram.
+- JSON data kan met een asynchrone request worden opgehaald uit een API
+
+### Browser technologies
+- Student kan de core functionaliteit van een use case doorgronden
+- Toegankelijkheid: De user experience is goed
+- Readme: In de beschrijving van het project staat een probleemdefinitie, hoe het probleem is opgelost en een uitleg van de code.
