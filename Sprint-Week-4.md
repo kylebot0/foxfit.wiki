@@ -34,10 +34,12 @@
 - Vergelijken makkelijk maken.
 - Labels aan de assen toevoegen
 - Datum aan de labels
-Grafiek Dagdoelen
-Vergelijken misschien makkelijker als het onder elkaar staat i.p.v. naast elkaar
-Datum aan de labels toevoegen
-Een titel en labels aan de assen toevoegen.
-Grafiek voor de kinderen
-Dagdoelen grafiek zou mooi zijn om toe te voegen wanneer je op een planeet klikt.
-Planeten moeten ook aan te klikken zijn als een week nog niet volledig is, of als er nog geen beker gegeven is. Moet eigenlijk al zichtbaar zijn zodra er een klein beetje data is.
+
+### Grafiek Dagdoelen
+- Vergelijken misschien makkelijker als het onder elkaar staat i.p.v. naast elkaar
+- Datum aan de labels toevoegen
+- Een titel en labels aan de assen toevoegen.
+
+### Grafiek voor de kinderen
+- Dagdoelen grafiek zou mooi zijn om toe te voegen wanneer je op een planeet klikt.
+- Planeten moeten ook aan te klikken zijn als een week nog niet volledig is, of als er nog geen beker gegeven is. Moet eigenlijk al zichtbaar zijn zodra er een klein beetje data is.
