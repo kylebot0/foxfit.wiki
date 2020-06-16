@@ -1,5 +1,5 @@
 ## Design Rationale
--
+- [Debriefing](https://github.com/kylebot0/foxfit/wiki/Design-Rationale)
 ## General
 - [Debriefing](https://github.com/kylebot0/foxfit/wiki/Debriefing)
 - [Requirements](https://github.com/kylebot0/foxfit/wiki/Requirements)
