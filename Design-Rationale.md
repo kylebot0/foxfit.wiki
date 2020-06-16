@@ -96,4 +96,8 @@ Op elke vrijdag aan het eind van elke week, zullen wij om 16.00 uur onze voortga
 - Laatste feedback verwerken
 - Presenteren
 
-## 
+## Probleem
+--------------------------------
+
+## Oplossing
+--------------------------------
