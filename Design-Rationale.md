@@ -1,3 +1,7 @@
+## Inhoudsopgave
+
+
+
 ## Debriefing FoxFit
 ### Context
 Het Foxfit platform is een mobiele applicatie voor kinderen en een website voor behandelaren met als doel kinderen met astma behandelen door ze te motiveren en ondersteunen om meer te bewegen. Foxfit is onderdeel van de SIMBA studie en is op dit moment bezig met een pilot.
@@ -81,3 +85,5 @@ Op elke vrijdag aan het eind van elke week, zullen wij om 16.00 uur onze voortga
 **Week 5:**
 - Laatste feedback verwerken
 - Presenteren
+
+## 
