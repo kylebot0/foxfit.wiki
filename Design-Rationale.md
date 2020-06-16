@@ -1,12 +1,12 @@
 ## Inhoudsopgave
-## General
+#### General
 - [Debriefing](https://github.com/kylebot0/foxfit/wiki/Debriefing)
 - [Requirements](https://github.com/kylebot0/foxfit/wiki/Requirements)
 - [Collaboration](https://github.com/kylebot0/foxfit/wiki/Collaboration)
 - [Images](https://github.com/kylebot0/foxfit/wiki/images)
 - [Vak-Criteria](https://github.com/kylebot0/foxfit/wiki/Rubrics)
 
-## Data
+#### Data
 - [Data analysis](https://github.com/kylebot0/foxfit/wiki/Data-Analysis)
 - [Data object](https://github.com/kylebot0/foxfit/wiki/Data-object)
 
