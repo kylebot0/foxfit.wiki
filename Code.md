@@ -185,3 +185,21 @@ Wanneer de data is opgehaald, wordt deze gefilterd op de meest recente week en w
 ### De grafiek
 De grafiek wordt opgebouwd met hulp van de `d3.js` library. Omdat deze pagina in totaal uit twee grafieken bestaat, heb ik een overkoepelende functie, genaamd `createGraphs`. Deze creëert de svg in de container die gedefinieerd wordt in het settings object met de hoogtes, breedtes en marges die daar staan ingesteld.
 Vervolgens zijn er twee functies om beide grafieken op te bouwen: `createMovementGraph()` en `createFeelingGraph()`. Deze functies bouwen enkel het assenstelsel op. Dat is nodig, zodat de code om de data in de grafiek te laden gescheiden kan blijven en enkel die functie aangeroepen kan worden om de grafiek met nieuwe data te vullen, zodat niet bij het wisselen van weken de complete grafiek opnieuw geladen hoeft te worden, maar enkel de waarden van de al aanwezige staven kunnen worden geupdate. Dat gebeurt in de twee functies `updateMovementGraph()` en `updateFeelingGraph`. 
+
+### Voor de kinderen pagina
+De code voor deze grafiek is te vinden in `public/scripts/planets.js`.
+Op de pagina voor de kinderen worden de planeten ingeladen op het moment dat de gebruiker op de pagina komt. Hier wordt vervolgens gekeken hoeveel weken al behaald zijn en op basis hiervan worden ingekleurde of grijze planeten en wel of geen trofeeën weergegeven. 
+```js
+Object.keys(trophy).forEach((singleTrophy, i) => {
+        …
+wrapper.insertAdjacentHTML('beforeend', `<div>${collectedTrophySource === false ? '' : `<img class="trophy" src="${collectedTrophy + collectedTrophySource}" />`}<img class="${className}" data-weekNumber="${i + 1}" data-obtained="${collectedTrophySource}" data-trophy="${singleTrophy}" src="${source + sourceVar}" /></div>`)
+    })
+```
+Vervolgens wordt er een click event aan elke planeet toegewezen die de grafiek van die week zal laten zien
+```js
+planet.addEventListener('click', function (e) {
+            addOverlayData(this)       
+})
+```
+Hierna wordt er op basis van de datasets, die hierboven eerder zijn toegewezen, de juiste data opgehaald en weergegeven in de grafiek.
+
