@@ -1,7 +1,7 @@
 ## Design Rationale
-- [Debriefing](https://github.com/kylebot0/foxfit/wiki/Design-Rationale)
-- [Probleem](https://github.com/kylebot0/foxfit/wiki/Design-Rationale)
-- [Oplossing](https://github.com/kylebot0/foxfit/wiki/Design-Rationale)
+- [Debriefing](https://github.com/kylebot0/foxfit/wiki/Debriefing)
+- [Probleem](https://github.com/kylebot0/foxfit/wiki/Probleem)
+- [Oplossing](https://github.com/kylebot0/foxfit/wiki/Oplossing)
 
 ## General
 - [Debriefing](https://github.com/kylebot0/foxfit/wiki/Debriefing)
