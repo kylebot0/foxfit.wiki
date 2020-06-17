@@ -1,5 +1,3 @@
-
-
 ## Pagina bewegingsgrafiek
 
 #### Beweging vergelijken
@@ -18,6 +16,18 @@ Bij het vergelijken van de beweging is het niet duidelijk welke datum de bewegin
 ![afb1](https://github.com/kylebot0/foxfit/blob/master/public/images/gifs/slider_beweging_grafiek.gif)
 
 Om het vergelijken makkelijker te maken met de twee grafieken, hebben wij ervoor gekozen om een slider toe te voegen. Als je namelijk alleen kijkt naar de grafiek is het moeilijk te zien of de ene bar groter is dan de andere. Met de slider kan je op het scherm klikken bij een bar en dan komt er een slider tevoorschijn. Als er een week verandert wordt dan blijft de slider nog steeds staan, dit is om te kijken of er echt verschil is tussen de weken. De slider kan ook weggehaald worden door alleen op “R” te drukken.
+
+## Gevoel
+Een andere behoefte van de zorgverleners was om te kunnen zien of een kind zich beter of slechter voelt wanneer het minder of meer beweegt. Het is natuurlijk dan de vraag of het kind meer beweegt als het zich goed voelt, of dat een kind zich beter gaat voelen wanneer het meer beweegt. Zodoende wordt er sochtends en savonds een meting gedaan.
+
+![afb1](https://github.com/kylebot0/foxfit/blob/master/public/images/gifs/gevoel_grafiek.gif)
+
+In de onderste grafiek is op een schaal van 1 tot 10 het cijfer wat een kind geeft aan hoe hij/zij zich voelt waar te nemen. In de bovenste grafiek zie je hoeveel een kind over die dag heeft bewogen. Deze beweging is gelijk aan de grafiek van de beweging verdeeld in drie categorieën van intensiteit, respectievelijk licht, medium en zwaar. Met de selectievakjes die tevens fungeren als legenda kan aangepast worden welke categorieën worden weergegeven. Daarnaast kunnen deze allemaal uitgeschakeld worden, wanneer een zorgverlener de gevoelscijfers afzonderlijk wil bekijken.
+
+
+Hieronder zie je nog dat wanneer de cursor zich over de verschillende staven beweegt, de precieze waarde en het label met de naam van het corresponderende dagdeel worden weergegeven.
+![afb2](https://github.com/kylebot0/foxfit/blob/master/public/images/gifs/gevoel_hover_grafiek.gif)
+#### 
 
 ## Dagdoelen
 ![afb1](https://github.com/kylebot0/foxfit/blob/master/public/images/gifs/scores_grafiek.gif)
