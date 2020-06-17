@@ -1,3 +1,7 @@
+## De opdrachtgever
+Het Foxfit platform is een mobiele applicatie voor kinderen en een website voor behandelaren met als doel kinderen met astma behandelen door ze te motiveren en ondersteunen om meer te bewegen. Foxfit is onderdeel van de SIMBA studie en is op dit moment bezig met een pilot. Astma behandelen Foxfit werkt samen met een beweegmonitor en helpt kinderen met astma om hun beweegactiviteiten te plannen en daadwerkelijk uit te voeren. Ontwikkeld door de Hogeschool van Amsterdam in samenwerking met GainPlay Studio.
+
+
 ## Het probleem
 
 In de huidige applicatie van Foxfit zitten meerdere problemen. Door deze problemen wordt de verzamelde data niet optimaal gebruikt, waardoor het voor de zorgverleners lastiger is om de kinderen met astma goed te begeleiden.
