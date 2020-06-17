@@ -204,5 +204,45 @@ planet.addEventListener('click', function (e) {
             addOverlayData(this)       
 })
 ```
-Hierna wordt er op basis van de datasets, die hierboven eerder zijn toegewezen, de juiste data opgehaald en weergegeven in de grafiek.
+Hierna wordt er op basis van de datasets, die hierboven eerder zijn toegewezen, de juiste data opgehaald en weergegeven in de grafiek. Deze grafiek wordt aangemaakt door middel van de `d3.js` library. 
+
+Op zowel de planeten pagina als op de grafiek pagina worden random sterren gegenereerd om het zo iets speelser te maken voor de kinderen. Op de planeten pagina vliegen de sterren achter de raket aan, op de grafiek pagina verschijnen deze sterren achter de beker. Voor beide sterren hebben wij een recursion functie aangemaakt, waarbij je bij het aanroepen van de functie bepaald hoeveel sterren er gegenereerd moeten worden. 
+
+Een voorbeeld van de grafiek pagina recursion:
+```js
+function generateTrophyStars(noS, index) {
+        let newStar = document.createElement('img')
+        const randomTop = Math.floor(Math.random() * 7)
+        const randomLeft = Math.floor(Math.random() * 10)
+        const plusOrMinus = Math.random() >= 0.5 ? '' : '-'
+        newStar.classList.add('star')
+        newStar.src = '/images/planets/star.svg'
+        newStar.style.width = 5 + Math.floor(Math.random() * 20) + 'px'
+        newStar.style.transform = 'rotate(' + Math.floor(Math.random() * 360) + 'deg' + ')'
+        newStar.style.top = 21 + '%'
+        newStar.style.left = 85 + '%'
+        document.querySelector('#graph-container').appendChild(newStar)
+        setTimeout(() => {
+            if(plusOrMinus === '-') {
+                newStar.style.top = 21 - randomTop + '%'
+                newStar.style.left = 85 - randomLeft + '%'
+            } else {
+                newStar.style.top = 21 + randomTop + '%'
+                newStar.style.left = 85 + randomLeft + '%'
+            }
+            
+        }, 10);
+        
+        setTimeout(() => {
+            newStar.classList.add('fade')
+            setTimeout(() => {
+                newStar.parentNode.removeChild(newStar)
+            }, 200);
+        }, 340);
+        setTimeout(() => {
+            console.log(noS, index)
+            if(noS > index) {console.log(index);index++; generateTrophyStars(noS, index)}
+        }, 50)
+    }
+```
 
