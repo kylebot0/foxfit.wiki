@@ -74,7 +74,7 @@ Om samen tot een dezelfde stijl te komen hebben wij een header gemaakt die wij i
 ### Pagina gevoelsscores
 De code voor deze grafiek is te vinden in `public/scripts/feeling.js`.
  
-Settings
+#### Settings
 Om de grafiek makkelijk aanpasbaar te maken heb ik bovenin een `settings` object toegevoegd. Hierin zijn de marges, de container waarin de grafiek geladen moet worden, de afstand tussen de grafieken en de labels voor de dagen aan te passen. Dit object heeft dan ook de volgende structuur.
  
 ```js
@@ -98,7 +98,7 @@ const settings = {,
 }
 ```
  
-States
+#### States
 Daarnaast was het nodig om bij te houden welke intensiteitscategorieën zichtbaar gemaakt worden in de grafiek. Daarom hebben wij een `states` object aangemaakt waarin deze categorieën getoggled kunnen worden. Dit object heeft de volgende structuur:
 ```js
 const states = {
@@ -109,7 +109,7 @@ const states = {
     }
 }
 ```
-Getters
+#### Getters
 Om op basis van de marges die in het settings object staan opgeslagen de breedtes en hoogtes voor de grafieken te berekenen, heb ik nog een object genaamd `getters` aangemaakt, waarmee gemakkelijk deze variabelen opgevraagd kunnen worden.
 
 ### API
