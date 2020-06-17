@@ -111,7 +111,8 @@ const states = {
 ```
 Getters
 Om op basis van de marges die in het settings object staan opgeslagen de breedtes en hoogtes voor de grafieken te berekenen, heb ik nog een object genaamd `getters` aangemaakt, waarmee gemakkelijk deze variabelen opgevraagd kunnen worden.
-API
+
+### API
 Vervolgens wordt de data opgehaald door de functie `getData()`. Deze functie haalt de nodige data op van onze API met het endpoint `/data/movement`. Ook het endpoint, de baseurl en het userID zijn in het `settings` object aan te passen. Zo wordt het makkelijk om deze grafiek voor meerdere gebruikers te implementeren of in het eigen dashboard op te nemen.
 Wanneer de data is opgehaald, wordt deze gefilterd op de meest recente week en wordt daarmee de grafiek geladen. Ook worden op dit moment de data gekoppeld aan het `select` element, zodat daarmee de geselecteerde week aangepast kan worden. Het `select` element krijgt een event-listener, zodat wanneer de geselecteerde week wordt aangepast, de grafiek wordt geupdate met de data die daarbij hoort. Zo hoeft voor het selecteren van een andere week niet elke keer een call naar de api te worden gedaan.
 De grafiek
