@@ -112,6 +112,72 @@ const states = {
 #### Getters
 Om op basis van de marges die in het settings object staan opgeslagen de breedtes en hoogtes voor de grafieken te berekenen, heb ik nog een object genaamd `getters` aangemaakt, waarmee gemakkelijk deze variabelen opgevraagd kunnen worden.
 
+### Pagina beweging
+
+#### Tranformed Data
+De data die ik verkrijg wordt met een `getData()` opgehaald en daarna met een `transformData()` aangepast. De tranformed data heb ik nodig om een stacked bar chart te maken.
+
+```js
+function transformData(rawData) {
+    const data = []
+    let week = []
+    let count = 1
+    rawData.data.pamData.forEach((item, i) => {
+        let activity = {
+            date: item.date,
+            total: (item.light_activity + item.medium_activity + item.heavy_activity),
+            light: item.light_activity,
+            medium: item.medium_activity,
+            heavy: item.heavy_activity
+        }
+        if (week.length >= 7) {
+            data.push({
+                week: count,
+                group: week
+            })
+            count = count + 1
+            week = []
+            week.push(activity)
+            return
+        } else {
+            week.push(activity)
+        }
+    })
+    return data
+}
+```
+#### Filter Data
+Om de filters toe te passen moet ik de data filteren. Omdat ik de originele data niet wil aanpassen moet ik eerst een copy maken en die opsturen voor het gebruik met de filters. Dit doe ik met een `filterData()` functie. Ik kan hierbij geen spread operator gebruiken `[...data]`, omdat die geen deep copy maakt. Hiervoor moet ik eerst alles omzetten naar een json string en daarna weer parsen. 
+
+```js
+function filterData(data, id, val) {
+    const deepCopy = JSON.parse(JSON.stringify(data))
+    let week = deepCopy[val].group
+    week.forEach((d) => {
+        d[id] = 0
+    })
+    return deepCopy
+}
+```
+
+#### Dag en datum
+De data die wij verkrijgen wordt in een andere notatie opgestuurd dan dat wij gewend zijn om te lezen. Hiervoor heb ik een `getDay()` en `getDate()` functie geschreven. Bij de `getDay()` functie word het omgezet naar een dag en bij de `getDate()` wordt het omgezet naar een datum.
+
+```js
+function getDate(d) {
+    let date = new Date(d)
+    return date.toLocaleDateString('nl-NL')
+}'
+
+function getDay(d) {
+    const days = ['Zondag', 'Maandag', 'Dinsdag', 'Woensdag', 'Donderdag', 'Vrijdag', 'Zaterdag']
+    let date = new Date(d)
+    let day = days[date.getDay()]
+    return day
+}
+```
+
+
 ### API
 Vervolgens wordt de data opgehaald door de functie `getData()`. Deze functie haalt de nodige data op van onze API met het endpoint `/data/movement`. Ook het endpoint, de baseurl en het userID zijn in het `settings` object aan te passen. Zo wordt het makkelijk om deze grafiek voor meerdere gebruikers te implementeren of in het eigen dashboard op te nemen.
 Wanneer de data is opgehaald, wordt deze gefilterd op de meest recente week en wordt daarmee de grafiek geladen. Ook worden op dit moment de data gekoppeld aan het `select` element, zodat daarmee de geselecteerde week aangepast kan worden. Het `select` element krijgt een event-listener, zodat wanneer de geselecteerde week wordt aangepast, de grafiek wordt geupdate met de data die daarbij hoort. Zo hoeft voor het selecteren van een andere week niet elke keer een call naar de api te worden gedaan.
