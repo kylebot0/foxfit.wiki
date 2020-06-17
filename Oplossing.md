@@ -1,5 +1,24 @@
 ## De oplossing
 
+### Pagina bewegingsgrafiek
+
+#### Beweging vergelijken
+![afb1](https://github.com/kylebot0/foxfit/blob/master/public/images/gifs/beweging_grafiek.gif)
+
+De zorgverleners hadden een tool nodig om de beweging van het kind te bekijken. Hierbij moest het duidelijk zijn of het kind voortgang had of juist niet. Dit hebben wij opgelost door een dubbele stacked bar chart te maken met lichte, medium en zware activiteit. Aan beide kanten is een grafiek geplot met de corresponderende week. De weken kunnen aangepast worden in de header boven de grafiek. Daar staat een dropdown menu met alle weeknummers in, dit geldt ook voor de andere kant van de grafiek. 
+
+Daarnaast zijn er ook nog filters die toegepast kunnen worden, boven de twee grafieken staan de checkboxes: lichte, medium en zware activiteit. Op deze checkboxes kan geklikt worden. Zodra er op geklikt wordt, worden de filters toegepast. Dan worden de bars aangepast naar de filters.
+
+#### Datum en dag
+![afb1](https://github.com/kylebot0/foxfit/blob/master/public/images/gifs/datum_beweging_grafiek.gif)
+
+Bij het vergelijken van de beweging is het niet duidelijk welke datum de beweging plaatsvindt, dit wordt vooral alleen met de dag van de week aangegeven. Dit hebben wij veranderd door toe te voegen dat als je over de dag heen hovert dat je dan de datum van die dag te zien krijgt. Dit verandert ook mee als de week verandert wordt. 
+
+#### Slider
+![afb1](https://github.com/kylebot0/foxfit/blob/master/public/images/gifs/slider_beweging_grafiek.gif)
+
+Om het vergelijken makkelijker te maken met de twee grafieken, hebben wij ervoor gekozen om een slider toe te voegen. Als je namelijk alleen kijkt naar de grafiek is het moeilijk te zien of de ene bar groter is dan de andere. Met de slider kan je op het scherm klikken bij een bar en dan komt er een slider tevoorschijn. Als er een week verandert wordt dan blijft de slider nog steeds staan, dit is om te kijken of er echt verschil is tussen de weken. De slider kan ook weggehaald worden door alleen op “R” te drukken.
+
 ### Dagdoelen
 ![afb1](https://github.com/kylebot0/foxfit/blob/master/public/images/gifs/scores_grafiek.gif)
 
