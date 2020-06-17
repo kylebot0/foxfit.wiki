@@ -1,4 +1,5 @@
 ## Design Rationale
+- [Inhoud](https://github.com/kylebot0/foxfit/wiki/Inhoud)
 - [Debriefing](https://github.com/kylebot0/foxfit/wiki/Debriefing)
 - [Probleem](https://github.com/kylebot0/foxfit/wiki/Probleem)
 - [Oplossing](https://github.com/kylebot0/foxfit/wiki/Oplossing)
