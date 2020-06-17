@@ -2,6 +2,7 @@
 - [Debriefing](https://github.com/kylebot0/foxfit/wiki/Debriefing)
 - [Probleem](https://github.com/kylebot0/foxfit/wiki/Probleem)
 - [Oplossing](https://github.com/kylebot0/foxfit/wiki/Oplossing)
+- [Code](https://github.com/kylebot0/foxfit/wiki/Code)
 
 ## General
 - [Debriefing](https://github.com/kylebot0/foxfit/wiki/Debriefing)
