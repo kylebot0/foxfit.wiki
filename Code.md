@@ -191,8 +191,11 @@ De code voor deze grafiek is te vinden in `public/scripts/planets.js`.
 Op de pagina voor de kinderen worden de planeten ingeladen op het moment dat de gebruiker op de pagina komt. Hier wordt vervolgens gekeken hoeveel weken al behaald zijn en op basis hiervan worden ingekleurde of grijze planeten en wel of geen trofeeën weergegeven. 
 ```js
 Object.keys(trophy).forEach((singleTrophy, i) => {
-        …
-wrapper.insertAdjacentHTML('beforeend', `<div>${collectedTrophySource === false ? '' : `<img class="trophy" src="${collectedTrophy + collectedTrophySource}" />`}<img class="${className}" data-weekNumber="${i + 1}" data-obtained="${collectedTrophySource}" data-trophy="${singleTrophy}" src="${source + sourceVar}" /></div>`)
+        ...
+collectedTrophySource = false / behaalde trofee bv. 'gold.svg'
+className = full / outline
+        ...
+        wrapper.insertAdjacentHTML('beforeend', `<div>${collectedTrophySource === false ? '' : `<img class="trophy" src="${collectedTrophy + collectedTrophySource}" />`}<img class="${className}" data-weekNumber="${i + 1}" data-obtained="${collectedTrophySource}" data-trophy="${singleTrophy}" src="${source + sourceVar}" /></div>`)
     })
 ```
 Vervolgens wordt er een click event aan elke planeet toegewezen die de grafiek van die week zal laten zien
