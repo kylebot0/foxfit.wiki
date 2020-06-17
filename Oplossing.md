@@ -5,7 +5,7 @@
 
 De zorgverleners hadden een tool nodig om de beweging van het kind te bekijken. Hierbij moest het duidelijk zijn of het kind voortgang had of juist niet. Dit hebben wij opgelost door een dubbele stacked bar chart te maken met lichte, medium en zware activiteit. Aan beide kanten is een grafiek geplot met de corresponderende week. De weken kunnen aangepast worden in de header boven de grafiek. Daar staat een dropdown menu met alle weeknummers in, dit geldt ook voor de andere kant van de grafiek. 
 
-In eerste instantie hadden wij hiervoor een line chart in gedachte, omdat je dan de voortgang makkelijker kon bekijken. Maar uit het onderzoek van Annette is gebleken dat line charts te moeilijk zijn voor de oprachtgevers. Wij hebben ook nog naar andere opties voor grafieken gekeken, maar wederom zijn de bar charts makkelijker voor de opdrachtgevers en daarom hebben wij hierbij ook voor de bar charts gekozen.
+In eerste instantie hadden wij hiervoor een line chart in gedachte, omdat je dan de voortgang makkelijker kon bekijken. Maar uit het onderzoek van de opdrachtgevers is gebleken dat line charts te moeilijk zijn voor de oprachtgevers. Wij hebben ook nog naar andere opties voor grafieken gekeken, maar wederom zijn de bar charts makkelijker voor de opdrachtgevers en daarom hebben wij hierbij ook voor de bar charts gekozen.
 
 Daarnaast zijn er ook nog filters die toegepast kunnen worden, boven de twee grafieken staan de checkboxes: lichte, medium en zware activiteit. Op deze checkboxes kan geklikt worden. Zodra er op geklikt wordt, worden de filters toegepast. Dan worden de bars aangepast naar de filters. 
 
