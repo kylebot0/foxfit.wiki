@@ -1,0 +1,119 @@
+### API
+Om goed met de data te kunnen werken, was het nodig zelf een API op te zetten, omdat de data tot nog toe enkel met SQL op te halen is. Zodoende hebben wij in onze app.js een route toegevoegd, genaamd `data`. Dit endpoint gebruiken wij om verschillende typen data op te halen in `.json` formaat en client side onze grafieken mee te renderen. In `routes/data.js` worden de verschillende endpoints gedefinieerd. Zodoende zijn er 5 verschillende endpoints:
+
+- **/user**, om de gebruikersgegevens op te halen als het ID en het ID van de beweegmeter.
+- **/daily**, om de data over hoe het kind zich dagelijks voelt op te halen.
+- **/trophy**, om de data over de behaalde trofeeën op te halen.
+- **/pam**, om de data van de beweegmeter op te halen.
+- **/all**, om in 1 keer alle bovenstaande data voor een gebruiker op te halen.
+
+In het bestand `modules/data.js` wordt per endpoint de query gedefinieerd, de data opgehaald en als `.json` aan de route aangeboden. Voor het ophalen van alle data en de userdata ziet dat er bijvoorbeeld als volgt uit:
+```js
+    async getAll() {        
+        const allData = await Api('SELECT * FROM pam_data')
+        return allData
+    },
+    async getUserData(userID) {
+        const userQuery = `SELECT * FROM simbapam.pa_users WHERE username = "${userID}";`
+        const userData = await  Api(userQuery)
+        return userData
+    },
+```
+
+De logica waarmee de SQL database wordt benaderd staat gedefinieerd in `modules/api.js`. Eerst wordt daar bovenin een connectie gedefinieerd, waarbij de nodige variabelen worden opgehaald uit onze `.env`:
+```js
+const con = mysql.createConnection({
+    host: process.env.HOSTNAME,
+    user: process.env.DBUSERNAME,
+    password: process.env.PASSWORD,
+    database: process.env.DATABASE,
+    port: process.env.HOSTPORT
+})
+```
+
+Daarna wordt connectie gemaakt met de database en wordt de query waarmee de functie wordt aangeroepen gebruikt om de nodige data op te halen:
+
+```js
+ 
+async function apiData (query){  
+    con.connect((err) => {
+        if(err){
+            console.log('Error connecting to Db or a handshake is already enqued')
+            return
+        }
+        console.log('Connection established')
+    })
+    
+    let promise = await new Promise((resolve) => {
+        con.query(query, function (error, results) {
+            if (error) throw error
+            
+            resolve(results)
+        })})
+    return await promise
+}
+```
+
+### Styling
+Om samen tot een dezelfde stijl te komen hebben wij een header gemaakt die wij in elke pagina hebben gezet, dit gaf al een klein idee van de stijl die wij aan moesten houden. Ook hebben wij gebruik gemaakt van custom variabelen binnen css
+```css
+:root {
+  --font-main: 'Roboto', sans-serif;
+  --font-weight-light: 300;
+  --font-weight-regular: 400;
+  --font-weight-bold: 500;
+ 
+  --c-blue-dark: rgb(43, 116, 122);
+  --c-blue: #3CC3B8;
+  --c-blue-light: #9DD3CF;
+  --c-blue-lightest: #DEF5F7;
+  --c-white: white;
+}
+```
+
+### Pagina gevoelsscores
+De code voor deze grafiek is te vinden in `public/scripts/feeling.js`.
+ 
+Settings
+Om de grafiek makkelijk aanpasbaar te maken heb ik bovenin een `settings` object toegevoegd. Hierin zijn de marges, de container waarin de grafiek geladen moet worden, de afstand tussen de grafieken en de labels voor de dagen aan te passen. Dit object heeft dan ook de volgende structuur.
+ 
+```js
+const settings = {,
+    api: {
+        baseUrl: window.location.protocol + '//' + window.location.host,
+        endpoint: '/data/movement/',
+        userID: 'PA043F3',
+    },
+    container: {
+        id: 'graph-container',
+    },
+    margins: {
+        left:100,
+        right:50,
+        top:40,
+        bottom: 40
+    },
+    spaceBetweenGraphs: 0,
+    dayLabels: ['Zondag', 'Maandag', 'Dinsdag', 'Woensdag', 'Donderdag', 'Vrijdag', 'Zaterdag']
+}
+```
+ 
+States
+Daarnaast was het nodig om bij te houden welke intensiteitscategorieën zichtbaar gemaakt worden in de grafiek. Daarom hebben wij een `states` object aangemaakt waarin deze categorieën getoggled kunnen worden. Dit object heeft de volgende structuur:
+```js
+const states = {
+    visibleIntensities: {
+        light: true,
+        medium: true,
+        heavy: true
+    }
+}
+```
+Getters
+Om op basis van de marges die in het settings object staan opgeslagen de breedtes en hoogtes voor de grafieken te berekenen, heb ik nog een object genaamd `getters` aangemaakt, waarmee gemakkelijk deze variabelen opgevraagd kunnen worden.
+API
+Vervolgens wordt de data opgehaald door de functie `getData()`. Deze functie haalt de nodige data op van onze API met het endpoint `/data/movement`. Ook het endpoint, de baseurl en het userID zijn in het `settings` object aan te passen. Zo wordt het makkelijk om deze grafiek voor meerdere gebruikers te implementeren of in het eigen dashboard op te nemen.
+Wanneer de data is opgehaald, wordt deze gefilterd op de meest recente week en wordt daarmee de grafiek geladen. Ook worden op dit moment de data gekoppeld aan het `select` element, zodat daarmee de geselecteerde week aangepast kan worden. Het `select` element krijgt een event-listener, zodat wanneer de geselecteerde week wordt aangepast, de grafiek wordt geupdate met de data die daarbij hoort. Zo hoeft voor het selecteren van een andere week niet elke keer een call naar de api te worden gedaan.
+De grafiek
+De grafiek wordt opgebouwd met hulp van de `d3.js` library. Omdat deze pagina in totaal uit twee grafieken bestaat, heb ik een overkoepelende functie, genaamd `createGraphs`. Deze creëert de svg in de container die gedefinieerd wordt in het settings object met de hoogtes, breedtes en marges die daar staan ingesteld.
+Vervolgens zijn er twee functies om beide grafieken op te bouwen: `createMovementGraph()` en `createFeelingGraph()`. Deze functies bouwen enkel het assenstelsel op. Dat is nodig, zodat de code om de data in de grafiek te laden gescheiden kan blijven en enkel die functie aangeroepen kan worden om de grafiek met nieuwe data te vullen, zodat niet bij het wisselen van weken de complete grafiek opnieuw geladen hoeft te worden, maar enkel de waarden van de al aanwezige staven kunnen worden geupdate. Dat gebeurt in de twee functies `updateMovementGraph()` en `updateFeelingGraph`. 
