@@ -1,17 +1,4 @@
-## Inhoudsopgave
-#### General
-- [Debriefing](https://github.com/kylebot0/foxfit/wiki/Debriefing)
-- [Requirements](https://github.com/kylebot0/foxfit/wiki/Requirements)
-- [Collaboration](https://github.com/kylebot0/foxfit/wiki/Collaboration)
-- [Images](https://github.com/kylebot0/foxfit/wiki/images)
-- [Vak-Criteria](https://github.com/kylebot0/foxfit/wiki/Rubrics)
 
-#### Data
-- [Data analysis](https://github.com/kylebot0/foxfit/wiki/Data-Analysis)
-- [Data object](https://github.com/kylebot0/foxfit/wiki/Data-object)
-
-
-------------------
 ## Debriefing FoxFit
 ### Context
 Het Foxfit platform is een mobiele applicatie voor kinderen en een website voor behandelaren met als doel kinderen met astma behandelen door ze te motiveren en ondersteunen om meer te bewegen. Foxfit is onderdeel van de SIMBA studie en is op dit moment bezig met een pilot.
@@ -96,8 +83,3 @@ Op elke vrijdag aan het eind van elke week, zullen wij om 16.00 uur onze voortga
 - Laatste feedback verwerken
 - Presenteren
 
-## Probleem
---------------------------------
-
-## Oplossing
---------------------------------
