@@ -1,7 +1,6 @@
 
-## De oplossing
 
-### Pagina bewegingsgrafiek
+## Pagina bewegingsgrafiek
 
 #### Beweging vergelijken
 ![afb1](https://github.com/kylebot0/foxfit/blob/master/public/images/gifs/beweging_grafiek.gif)
@@ -20,7 +19,7 @@ Bij het vergelijken van de beweging is het niet duidelijk welke datum de bewegin
 
 Om het vergelijken makkelijker te maken met de twee grafieken, hebben wij ervoor gekozen om een slider toe te voegen. Als je namelijk alleen kijkt naar de grafiek is het moeilijk te zien of de ene bar groter is dan de andere. Met de slider kan je op het scherm klikken bij een bar en dan komt er een slider tevoorschijn. Als er een week verandert wordt dan blijft de slider nog steeds staan, dit is om te kijken of er echt verschil is tussen de weken. De slider kan ook weggehaald worden door alleen op “R” te drukken.
 
-### Dagdoelen
+## Dagdoelen
 ![afb1](https://github.com/kylebot0/foxfit/blob/master/public/images/gifs/scores_grafiek.gif)
 
 
@@ -30,7 +29,7 @@ Wij hadden hier eerst gekozen voor groen, geel/oranje en rood. Hierbij stond gro
 
 
 
-### Voor de kinderen
+## Voor de kinderen
 ![afb1](https://github.com/kylebot0/foxfit/blob/master/public/images/gifs/kinderen_grafiek.gif)
 ![afb1](https://github.com/kylebot0/foxfit/blob/master/public/images/gifs/kinderen_hover_grafiek.gif)
 
